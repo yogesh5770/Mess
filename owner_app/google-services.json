@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "832054452198",
+    "project_id": "mess-47b7e",
+    "storage_bucket": "mess-47b7e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:832054452198:android:3513494b114f8467398027",
+        "android_client_info": {
+          "package_name": "com.mess.app.owner"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD-YZ1wMkiQTL4RlZgLUtbtkXLkWozxqi8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:832054452198:android:f8f253c37229ad2c398027",
+        "android_client_info": {
+          "package_name": "com.mess.app.user"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD-YZ1wMkiQTL4RlZgLUtbtkXLkWozxqi8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
